@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상품 상세 - 교보문고</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        .detail-tab-wrapper {
+            position: sticky !important;
+            top: 68px !important; /* [핵심] 여기서 숫자를 10씩 조절하며 완벽한 위치를 찾습니다! */
+            background-color: #fff !important;
+            z-index: 999 !important; 
+        }
+    </style>
+</head>
+
+<body>
+    <header class="kyobo-header detail-header">
+        <div class="header-top-line">
+            <div class="container">
+                <nav class="service-nav">
+                    <div class="service-tabs">
+                        <div class="tab-item purple"><span>교보문고</span></div>
+                        <div class="tab-item blue"><span>eBook</span></div>
+                        <div class="tab-item teal"><span>sam</span></div>
+                        <div class="tab-item red"><span>핫트랙스</span></div>
+                        <div class="tab-item white"><span>바로출판</span></div>
+                    </div>
+                </nav>
+
+                <ul class="top-util">
+                    <li>회원가입</li>
+                    <li>로그인</li>
+                    <li>회원혜택 ▾</li>
+                    <li>주문배송</li>
+                    <li>매장안내</li>
+                    <li>고객센터</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="header-main-line">
+            <div class="container main-bar">
+
+                <div class="sticky-hamburger">
+                    <span class="material-symbols-outlined">menu</span>
+                </div>
+
+                <div class="logo">
+                    <img src="./img/logo.svg" alt="교보문고">
+                </div>
+
+                <div class="search-container">
+                    <div class="search-category">통합검색 ▾</div>
+                    <div class="divider"></div>
+                    <input type="text" placeholder="제목만으로도 마음을 붙잡는 책!">
+                    <button class="search-btn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+
+                <div class="user-icons">
+                    <div class="cart-icon">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                    </div>
+                    <div class="profile-icon">
+                        <span class="material-symbols-outlined">person</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="gnb-line">
+            <div class="container gnb-wrapper">
+                <div class="gnb-left">
+                    <div class="all-menu">
+                        <span class="material-symbols-outlined">menu</span>
+                    </div>
+
+                    <ul class="gnb-menu">
+                        <li class="green-point">트렌드+ ✨</li>
+                        <li class="green-point">헤일메리 🚀</li>
+                        <li>베스트</li>
+                        <li>신상품</li>
+                        <li class="green">이벤트</li>
+                        <li>바로펀딩</li>
+                        <li>PICKS</li>
+                        <li>CASTing</li>
+                        <li>컬처라운지</li>
+                        <li class="plus-icon"><span class="material-symbols-outlined">add</span></li>
+                    </ul>
+                </div>
+
+                <div class="gnb-right">
+                    <span>오늘의 미션</span>
+                    <span>할인혜택</span>
+                    <div class="book-dropdown">
+                        오늘부터 1권 <span class="material-symbols-outlined" style="font-size: 16px;">arrow_drop_down</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="detail-main">
+        <div class="container detail-container">
+
+            <div class="breadcrumb">
+                <a href="#" class="home-icon"><i class="fa-solid fa-house"></i></a>
+                <span class="slash">/</span>
+                <a href="#" class="bread-link">국내도서 <span class="circle-icon"><i
+                            class="fa-solid fa-angle-down"></i></span></a>
+                <span class="slash">/</span>
+                <a href="#" class="bread-link">경제/경영 <span class="circle-icon"><i
+                            class="fa-solid fa-angle-down"></i></span></a>
+                <span class="slash">/</span>
+                <a href="#" class="bread-link">경제일반 <span class="circle-icon"><i
+                            class="fa-solid fa-angle-down"></i></span></a>
+                <span class="slash">/</span>
+                <a href="#" class="bread-link">경제전망 <span class="circle-icon"><i
+                            class="fa-solid fa-angle-down"></i></span></a>
+            </div>
+
+            <section class="product-detail-top">
+
+                <div class="product-title-header">
+                    <h1 class="p-title">박태웅의 AI 강의 2026</h1>
+                    <button class="btn-share"><i class="fa-solid fa-share-nodes"></i></button>
+                </div>
+
+                <div class="product-format-tabs">
+                    <div class="format-tab active">
+                        <span class="f-type">국내도서</span>
+                        <span class="f-price">20,700원</span>
+                    </div>
+                    <div class="format-tab">
+                        <span class="f-type">eBook</span>
+                        <span class="f-price">16,560원</span>
+                    </div>
+                </div>
+
+                <div class="product-3col-wrap">
+
+                    <div class="col-left">
+                        <div class="author-info">
+                            <p><strong>박태웅</strong> 저자(글)</p>
+                            <p class="pub-date">한빛비즈 · 2026년 03월 20일</p>
+                        </div>
+
+                        <div class="best-rank">
+                            <i class="fa-solid fa-crown"></i> 주간베스트 <span>국내도서 15위 · 경제/경영 2위</span>
+                        </div>
+
+                        <div class="review-box">
+                            <div class="rating">
+                                <span class="score"><i class="fa-solid fa-seedling"></i> 9.6</span>
+                                <div class="clovers">
+                                    <i class="fa-solid fa-clover"></i><i class="fa-solid fa-clover"></i><i
+                                        class="fa-solid fa-clover"></i><i class="fa-solid fa-clover"></i>
+                                </div>
+                                <p class="review-count">(29개의 리뷰)</p>
+                            </div>
+                            <div class="review-divider"></div>
+                            <div class="keyword">
+                                <span class="quote-icon">“</span>
+                                <p class="k-text">최고예요</p>
+                                <p class="k-percent">(38%의 구매자)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-center">
+                        <div class="book-cover">
+                            <img src="./img/todays/1.webp" alt="박태웅의 AI 강의 2026" id="detail-main-img">
+
+                            <div class="cover-overlay">
+                                <button class="btn-prev-img"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="btn-zoom"><i class="fa-solid fa-magnifying-glass"></i> 크게보기</button>
+                                <button class="btn-next-img"><i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="cover-pagination">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            <span><strong id="current-img-num">01</strong> - 03</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+
+                        <div class="preview-btn-group">
+                            <button class="btn-preview"><i class="fa-solid fa-book-open"></i> 미리보기</button>
+                            <button class="btn-preview"><i class="fa-solid fa-magnifying-glass"></i> eBook 미리보기</button>
+                        </div>
+                    </div>
+
+                    <div class="col-right">
+                        <div class="badge-group">
+                            <span class="b-line blue">2026년 03월 31일 오늘의 선택</span>
+                            <span class="b-line blue">MD의 선택</span>
+                            <span class="b-fill">무료배송</span>
+                            <span class="b-line">사은품</span>
+                            <span class="b-line">이벤트</span>
+                            <span class="b-line">소득공제</span>
+                        </div>
+
+                        <div class="price-box">
+                            <span class="p-discount">10%</span>
+                            <span class="p-sell"><strong>20,700</strong>원</span>
+                            <span class="p-std">23,000원</span>
+                        </div>
+
+                        <ul class="benefit-list">
+                            <li>
+                                <span class="b-label">적립/혜택</span>
+                                <span class="b-val text-green">1,150P <i class="fa-solid fa-chevron-down"></i></span>
+                            </li>
+                            <li class="delivery-row">
+                                <span class="b-label">배송안내</span>
+                                <div class="d-info">
+                                    <p>무료배송 <i class="fa-regular fa-circle-question"></i></p>
+                                    <p class="d-today">당일배송 <strong>오늘(금) 도착</strong> <i
+                                            class="fa-regular fa-circle-question"></i></p>
+                                    <p class="d-base">기본배송지 기준 <i class="fa-regular fa-circle-question"></i></p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="login-prompt">
+                            <a href="#" class="text-green">로그인</a> 후 <strong>정확한 배송 안내</strong>를 받아보세요!
+                        </div>
+
+                        <div class="promo-banner">
+                            <div class="p-text">
+                                <p>이달의 꽃과 함께 책을 받아보세요!</p>
+                                <span>· 1권 구매 시 결제 단계에서 적용 가능합니다.</span>
+                            </div>
+                            <button class="btn-detail">자세히 보기 <i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+
+                        <div class="stock-alert">
+                            <p>알림 신청하시면 원하시는 정보를<br>받아 보실 수 있습니다.</p>
+                            <button class="btn-alert"><i class="fa-regular fa-bell"></i> 알림신청</button>
+                        </div>
+
+                        <button class="btn-store-stock"><i class="fa-solid fa-location-dot"></i> 매장 재고·위치</button>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+        <div class="detail-tab-wrapper">
+            <div class="container">
+                <nav class="detail-tab-menu">
+                    <ul>
+                        <li><a href="#event">이벤트</a></li>
+                        <li><a href="#info">상품정보</a></li>
+                        <li><a href="#review">리뷰 (54)</a></li>
+                        <li><a href="#exchange">교환/반품/품절</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="container detail-content-wrap">
+
+            <div class="content-left">
+                <section class="book-event-section" id="event">
+                    <div class="section-header">
+                        <h2 class="section-title">이 책의 이벤트</h2>
+                        <span class="disclaimer">* 해외주문/바로드림/제휴사주문/업체배송건의 경우 1+1 증정상품이 발송되지 않습니다.</span>
+                    </div>
+
+                    <div class="event-grid">
+                        <div class="event-item">
+                            <div class="event-img"><img src="./img/event/1.jpg" alt="만나봐요! 고트"
+                                    style="background-color: #f0f4f5;"></div>
+                            <p class="e-title">만나봐요! 고트goat</p>
+                            <p class="e-date">2026/04/01 ~ 2026/04/30</p>
+                        </div>
+                        <div class="event-item">
+                            <div class="event-img"><img src="./img/event/2.jpg" alt="커피 향과 함께"
+                                    style="background-color: #a4b4e4;"></div>
+                            <p class="e-title">커피 향과 함께 채우는 나만의 시간</p>
+                            <p class="e-date">2026/03/31 ~ 2026/04/30</p>
+                        </div>
+                        <div class="event-item">
+                            <div class="event-img"><img src="./img/event/3.jpg" alt="이달의 책"
+                                    style="background-color: #e24e4b;"></div>
+                            <p class="e-title">이달의 책 2026년 4월</p>
+                            <p class="e-date">2026/04/01 ~ 2026/04/30</p>
+                        </div>
+                        <div class="event-item">
+                            <div class="event-img"><img src="./img/event/4.jpg" alt="초판 한정 이벤트"
+                                    style="background-color: #eaeaea;"></div>
+                            <p class="e-title">『박태웅의 AI 강의 2026』 초판 한정 이벤트</p>
+                            <p class="e-date">2026/03/12 ~ 2026/04/30</p>
+                        </div>
+                        <div class="event-item">
+                            <div class="event-img"><img src="./img/event/5.jpg" alt="OttOn"
+                                    style="background-color: #c4a7d6;"></div>
+                            <p class="e-title">OttOn 어떤 4호: 비밀</p>
+                            <p class="e-date">2025/12/31 ~ 2026/12/31</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="book-event-section" id="event">
+                </section>
+                <section class="book-info-section" id="info">
+                    <div class="section-header">
+                        <h2 class="section-title">상품정보</h2>
+                    </div>
+
+                    <div class="detail-img-wrap">
+                        <img src="./img/long_desc.jpg" alt="상품 상세 설명">
+                    </div>
+
+                    <div class="btn-more-wrap">
+                        <button class="btn-detail-more">상품정보 펼쳐보기 <i class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                </section>
+            </div>
+
+            <div class="content-right">
+                <section class="pleasant-discovery-section">
+                    <div class="sidebar-header">
+                        <h3 class="sidebar-title">기분 좋은 발견</h3>
+                        <a href="#" class="btn-more">더보기 <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+
+                    <div class="discovery-drag-area" id="discovery-slider">
+
+                        <div class="discovery-item">
+                            <img src="./img/event/1..jpg" alt="아이유 & 변우석">
+                        </div>
+
+                        <div class="discovery-item">
+                            <img src="./img/event/2..jpg" alt="재미있는 What if">
+                        </div>
+
+                        <div class="discovery-item">
+                            <img src="./img/event/3..jpg" alt="나를 위한 문장들">
+                        </div>
+
+                        <div class="discovery-item">
+                            <img src="./img/event/4..jpg" alt="봄날의 시집">
+                        </div>
+
+                        <div class="discovery-item">
+                            <img src="./img/event/5..png" alt="베스트 굿즈">
+                        </div>
+
+                    </div>
+
+                    <div class="sidebar-divider"></div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="kyobo-footer-area">
+        <div class="footer-notice-line">
+            <div class="container">
+                <div class="notice-item">
+                    <strong>공지사항 <i class="fa-solid fa-chevron-right"></i></strong>
+                    <a href="#">교보문고 기프트카드&교보캐시 적립 혜택 변경 안내</a>
+                </div>
+                <div class="notice-divider"></div>
+                <div class="notice-item">
+                    <strong>당첨자발표 <i class="fa-solid fa-chevron-right"></i></strong>
+                    <a href="#">[문학/만화] 『우리들의 후쿠오카 여행』 출간 기념 이벤트 당첨자 발표</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-main-info">
+            <div class="container footer-flex-wrap">
+                <div class="footer-left">
+                    <div class="footer-logos">
+                        <img src="./img/logo.svg" alt="교보문고" class="f-main-logo">
+                        <div class="kcsi-badge">
+                            <span class="badge-box">KCSI</span>
+                            <p>2025년 한국산업의 고객만족도<br>온라인서점 부문 1위<br>KAMC 선정</p>
+                        </div>
+                    </div>
+                    <ul class="footer-menu">
+                        <li><a href="#">회사소개</a></li>
+                        <li><a href="#">이용약관</a></li>
+                        <li><a href="#" class="bold">개인정보처리방침</a></li>
+                        <li><a href="#">청소년보호정책</a></li>
+                        <li><a href="#">대량구매서비스</a></li>
+                        <li><a href="#">협력사여러분</a></li>
+                        <li><a href="#">채용정보</a></li>
+                        <li><a href="#">광고소개</a></li>
+                    </ul>
+                    <div class="company-details">
+                        <p>(주)교보문고 <span class="bar">|</span> 서울특별시 종로구 종로1 <span class="bar">|</span> 대표이사 : 허정도 <span
+                                class="bar">|</span> 사업자등록번호 : 102-81-11670
+                            <a href="#" class="btn-info">사업자정보확인 <i class="fa-solid fa-chevron-right"></i></a>
+                        </p>
+                        <p>대표전화(발신자부담) : 1544-1900(교보문고) · 1661-1112(핫트랙스) <span class="bar">|</span> FAX :
+                            0502-987-5711(지역번호 공통)</p>
+                        <p>서울특별시 통신판매업신고번호 : 제 653호</p>
+                    </div>
+                    <p class="copyright">© KYOBO BOOK CENTRE</p>
+                </div>
+                <div class="footer-right">
+                    <div class="family-sns-wrap">
+                        <select class="footer-select">
+                            <option>Family Site</option>
+                        </select>
+                        <select class="footer-select">
+                            <option>SNS 바로가기</option>
+                        </select>
+                    </div>
+                    <div class="toss-info">
+                        <p class="toss-title">토스페이먼츠 구매안전서비스 <a href="#" class="btn-info">서비스가입확인 <i
+                                    class="fa-solid fa-chevron-right"></i></a></p>
+                        <p class="toss-desc">고객님은 안전거래를 위해 현금 등으로 결제시 저희 쇼핑몰에서 가입한 토스페이먼츠<br>의 구매안전서비스를 이용하실 수 있습니다.</p>
+                    </div>
+                    <div class="isms-info">
+                        <div class="isms-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="isms-text">
+                            <div class="isms-title">정보보호관리체계<br>ISMS 인증획득</div>
+                            <div class="isms-desc">[인증범위] 인터넷 교보문고 및 브랜드 서비스 운영<br>[유효기간] 2023.11.15 ~ 2026.11.14</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed-purchase-bar">
+        <div class="container purchase-bar-inner">
+
+            <div class="total-price-box">
+                <span class="t-label">총 상품 금액</span>
+                <span class="t-price"><strong>20,700</strong>원</span>
+            </div>
+
+            <div class="purchase-controls">
+
+                <div class="quantity-box">
+                    <button class="btn-minus"><i class="fa-solid fa-minus"></i></button>
+                    <input type="text" value="1" readonly>
+                    <button class="btn-plus"><i class="fa-solid fa-plus"></i></button>
+                </div>
+
+                <button class="btn-heart"><i class="fa-regular fa-heart"></i></button>
+
+                <button class="btn-gift"><i class="fa-solid fa-gift"></i> 선물하기</button>
+                <button class="btn-cart-outline">장바구니</button>
+                <button class="btn-direct">바로드림</button>
+                <button class="btn-buy-solid">바로구매</button>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
